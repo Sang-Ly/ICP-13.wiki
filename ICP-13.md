@@ -18,19 +18,7 @@ The approach we took to complete both portion of the in class project is to firs
 The workflow of the first portion of ICP 13 were straight forward of using NodeMCU and Arduino to create our web page and transfer on and off power to the LED. However, the workflow for our second portion of the ICP 13 were challenging. However, we over came the difficult and manage to successfully complete it. We combine NodeMCU with Arudino and Light sensor which allow us to control sending and receiving data via web page. We than used MIT App Inventor to send and receive data to our mobile phone.
 
 ![](https://github.com/Sang-Ly/ICP-13/blob/master/image%20(1).png)
-https://github.com/Sang-Ly/ICP-13/blob/master/image%20(1).png
 
-<a href="http://tinypic.com?ref=2s60o4h" target="_blank"><img src="http://i66.tinypic.com/2s60o4h.png" border="0" alt="Image and video hosting by TinyPic"></a>
-
-<a href="http://tinypic.com?ref=2emd7w6" target="_blank"><img src="http://i63.tinypic.com/2emd7w6.png" border="0" alt="Image and video hosting by TinyPic"></a>
-
-<a href="http://tinypic.com?ref=1s00ok" target="_blank"><img src="http://i68.tinypic.com/1s00ok.png" border="0" alt="Image and video hosting by TinyPic"></a>
-
-<a href="http://tinypic.com?ref=ejveow" target="_blank"><img src="http://i67.tinypic.com/ejveow.png" border="0" alt="Image and video hosting by TinyPic"></a>
-
-<a href="http://tinypic.com?ref=22yo7d" target="_blank"><img src="http://i64.tinypic.com/22yo7d.png" border="0" alt="Image and video hosting by TinyPic"></a>
-
-<a href="http://tinypic.com?ref=ba7ut" target="_blank"><img src="http://i68.tinypic.com/ba7ut.png" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ### Circuit Diagram
 
