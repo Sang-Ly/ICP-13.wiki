@@ -26,6 +26,9 @@ The workflow of the first portion of ICP 13 were straight forward of using NodeM
 
 ### Circuit Diagram
 
+![](https://github.com/Sang-Ly/ICP-13/blob/master/Circuit-Diagram-for-Controlling-LED-via-NodeMCU-Webserver.png)
+This is how we connect our LED light.
+
 ![](https://github.com/Sang-Ly/ICP-13/blob/master/light%20sensor.png)
 This is how we connect our Light Sensor.
 
