@@ -33,6 +33,9 @@ This is how we connect our LED light.
 ![](https://github.com/Sang-Ly/ICP-13/blob/master/NodeMCU.png)
 This is how we connect our Light Sensor.
 
+![](https://github.com/Sang-Ly/ICP-13/blob/master/IMG_0876.JPG)
+![](https://github.com/Sang-Ly/ICP-13/blob/master/IMG_0877.JPG)
+
 ### Parameter
 
 The parameter we had to include in the first portion of this in class project were the NodeMCU, LED light, Arudino, WiFi and a web page. For our second portion of the project we had to include some from the first portion such as, NodeMCU, Arduino, WiFi, web page and some new component such as, Light Sensor, MIT App Inventor and mobile phone.
