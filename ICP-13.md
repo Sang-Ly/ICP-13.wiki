@@ -26,6 +26,9 @@ The workflow of the first portion of ICP 13 were straight forward of using NodeM
 
 ### Circuit Diagram
 
+![](https://github.com/Sang-Ly/ICP-13/blob/master/light%20sensor.png)
+This is how we connect our Light Sensor.
+
 ### Parameter
 
 The parameter we had to include in the first portion of this in class project were the NodeMCU, LED light, Arudino, WiFi and a web page. For our second portion of the project we had to include some from the first portion such as, NodeMCU, Arduino, WiFi, web page and some new component such as, Light Sensor, MIT App Inventor and mobile phone.
