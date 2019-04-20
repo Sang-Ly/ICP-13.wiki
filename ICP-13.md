@@ -1,6 +1,9 @@
 ### Video
 https://www.youtube.com/watch?v=A52NNElc48o&feature=youtu.be
 
+### Sources Code
+https://github.com/Sang-Ly/ICP-13/tree/master/ICP%2013
+
 ### Introduction
 
 Create an in class project (ICP 13). For the first portion of the in class project, create a web page that control turning on and off an LED light. The component that are needed to complete this task are the following, NodeMCU, Arduino, and LED light. For the second portion of the in class project, integrating the first portion of using a web page to control a sensor. Using any sensor transmit the data to both a mobile application and web page. On top of that, provide the ability to turn on and off the sensor via web page or mobile device. The component that are needed are, NodeMCU, Arduino, MIT App Inventor, sensor (Light Sensor), mobile phone, and WiFi connection.
