@@ -30,6 +30,7 @@ The workflow of the first portion of ICP 13 were straight forward of using NodeM
 This is how we connect our LED light.
 
 ![](https://github.com/Sang-Ly/ICP-13/blob/master/light%20sensor.png)
+![](https://github.com/Sang-Ly/ICP-13/blob/master/NodeMCU.png)
 This is how we connect our Light Sensor.
 
 ### Parameter
